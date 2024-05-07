@@ -14,5 +14,7 @@ We pushed hard and got something written.
 
 I learned what writing takes.
 
+I learned that I can sleep 9-4 instead of my usual 9-5 somewhat sustainably. I gained an hour of productivity.
+
 I did some "science": started with a model hypothesis (simultaneous fits), saw that it didn't work, and adjusted methods.
 
